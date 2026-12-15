@@ -1,0 +1,7 @@
+# Use this workspace to collaborate
+workspace:
+  id: 7f53187b-cd31-4d79-80e9-16856d491bab
+
+localResources:
+  collections:
+    - ../Baozi Store API
